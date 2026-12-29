@@ -1,5 +1,7 @@
 # AGENTS.md — vikunja-pwa-fork
 
+This file is this project's agent charter, the per-project twin of the global agents constitution; the two-layer naming is ruled 2026-12-29 (`dl-20261229T155736-2563`) and defined in `~/.agents/agents-md-detail/new-project-scaffolding.md`.
+
 This is a fork of [Bassey240/vikunja-pwa](https://github.com/Bassey240/vikunja-pwa) (AGPL-3.0), see [PURPOSE.md](PURPOSE.md).
 
 ## Fork status and remotes
